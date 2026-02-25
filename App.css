@@ -1,0 +1,116 @@
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2.5em;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.read-the-docs {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Add spacing between UI elements */
+.ui-spacing > * + * {
+  margin-top: 1.5rem;
+}
+
+/* Improved padding for better UI layout */
+.section-padding {
+  padding: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 3.5rem;
+  }
+}
+
+/* Enhanced visual separation */
+.ui-divider {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  margin: 2rem 0;
+}
+
+.dark .ui-divider {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Dark mode button styling fixes */
+.dark button:not([class*="bg-"]) {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Better spacing between header elements */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Fix spacing between button groups */
+.button-group {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Improved container depth perception in dark mode */
+.dark .container-elevated {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Enhanced form controls for dark mode */
+.dark .form-control {
+  border-color: rgba(255, 255, 255, 0.3);
+  background-color: rgba(30, 30, 30, 0.8);
+}
+
+/* Improved toggle button contrast in dark mode */
+.dark .toggle-group {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: rgba(40, 40, 40, 0.8);
+}
+
+.dark .toggle-item[data-state="on"] {
+  background-color: #3b82f6;
+  color: white;
+}
